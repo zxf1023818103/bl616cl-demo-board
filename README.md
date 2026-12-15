@@ -18,6 +18,12 @@
   <img src="docs/render_iso_right.png" alt="BL616CL Demo Board RJ45 Side View" width="90%">
 </p>
 
+| 前侧（TF / 双 Type-C） | 右侧（下沉式 RJ45） |
+| :---: | :---: |
+| ![Front View](docs/render_front.png) | ![Right View](docs/render_right.png) |
+| **左侧（模组 / 按键）** | **后侧（天线镂空槽）** |
+| ![Left View](docs/render_left.png) | ![Back View](docs/render_back.png) |
+
 > *注：3D 效果图按工程默认叠层（沉金 ENIG + 绿油）渲染展示；`V1.0` 首次实单采用有铅喷锡工艺，详见下方打样记录。*
 
 ---
@@ -103,7 +109,7 @@
 ├── bl616cl-demo-board.pretty/                                 # 自定义封装库
 ├── 3dmodels/                                                  # 自定义 3D 模型（STEP / WRL）
 ├── fp-lib-table / sym-lib-table                               # 项目级库表（${KIPRJMOD} 相对路径）
-├── docs/                                                      # 3D 渲染效果图
+├── docs/                                                      # 3D 渲染效果图（主视 / 正反 / 斜视 / 四向侧面）
 └── fabrication/huaqiu/
     ├── bl616cl-demo-board_Huaqiu_7628_Gerber.zip              # Gerber + PTH/NPTH 钻孔
     ├── Huaqiu_SMT_BOM.{xlsx,csv}                              # 原始导出参考 BOM（35 种 / 76 颗）
