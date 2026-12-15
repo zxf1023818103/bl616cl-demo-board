@@ -18,6 +18,8 @@
   <img src="docs/render_iso_right.png" alt="BL616CL Demo Board RJ45 Side View" width="90%">
 </p>
 
+> *注：3D 效果图按工程默认叠层（沉金 ENIG + 绿油）渲染展示；`V1.0` 首次实单采用有铅喷锡工艺，详见下方打样记录。*
+
 ---
 
 ## 硬件特性
@@ -25,7 +27,7 @@
 | 模块 | 主要器件 / 位号 | 说明 |
 |---|---|---|
 | **主控模组** | `U1` — Ai-Thinker `Ai-M64P-32S` | BL616CL（4MB Flash + 4MB PSRAM）；顶部 PCB 预留 `20.0 × 8.0 mm` U 型天线镂空槽及 4 层全净空区 |
-| **有线以太网** | `U3` — Microchip `LAN8720A`（QFN-24）<br>`X1` — 25MHz 无源晶振（3225-4P，18pF）<br>`T1` — SOP-16 百兆网络变压器<br>`J3` — 下沉式带灯 RJ45（`FG-RJ-050-2`） | 10/100Base-TX RMII 接口；内部 1.2V LDO 使能（`REGOFF=0`），`nINTSEL=0` 工作于 **50MHz REF_CLK Out 模式**；含 Bob-Smith 端接（`4×75Ω` + `2×1nF/2kV`）、`1MΩ` 1206 泄放电阻与 `SG1`（`0.3 mm` 沉金放电尖端） |
+| **有线以太网** | `U3` — Microchip `LAN8720A`（QFN-24）<br>`X1` — 25MHz 无源晶振（3225-4P，18pF）<br>`T1` — SOP-16 百兆网络变压器<br>`J3` — 下沉式带灯 RJ45（`FG-RJ-050-2`） | 10/100Base-TX RMII 接口；内部 1.2V LDO 使能（`REGOFF=0`），`nINTSEL=0` 工作于 **50MHz REF_CLK Out 模式**；含 Bob-Smith 端接（`4×75Ω` + `2×1nF/2kV`）、`1MΩ` 1206 泄放电阻与 `SG1`（`0.3 mm` 放电尖端） |
 | **USB 转串口** | `J1` — `TYPE-C-31-M-12`<br>`U4` — WCH `CH340C`（SOP-16） | 内置晶振，3.3V 供电；接 `UART0`，`DTR#`/`RTS#` 经 `1kΩ`（`R28`/`R29`）直连 `BOOT`/`EN` 支持串口自动下载 |
 | **原生 USB** | `J2` — `TYPE-C-31-M-12` | 直连 BL616CL 原生 USB 2.0（`IO32`/`IO33`）；`J1`/`J2` 均配备独立 `5.1kΩ` CC1/CC2 下拉（支持 C-to-C 线缆 5V 取电） |
 | **电源管理** | `U2` — Richtek `RT8059GJ5`（TSOT23-5）<br>`D1`/`D2` — `SS34`（SMA）<br>`FB1` — TDK `600Ω@100MHz 1A`（0603） | 双路 USB-C 经 `SS34` OR-ing 防倒灌供电；1.5MHz/1A 同步降压 Buck 输出约 `3.33V`（`R1=100kΩ 1%`、`R2=22kΩ 1%`、`L1=2.2µH`、`2×22µF 0805`）；`+3V3_ETH` 经磁珠 `FB1` 独立隔离滤波 |
@@ -67,11 +69,10 @@
 
 ---
 
-## PCB 叠层与制板参数
+## PCB 叠层与设计参数
 
 - **外形尺寸**：`72.0 × 50.0 mm`（4 个 M2 固定孔 `H1~H4`，孔径 `Ø2.2 mm`，孔距 `65.0 × 35.0 mm`）
-- **层数 / 板厚 / 工艺**：4 层 FR4、`1.6 mm`、**沉金（ENIG）**、绿油白字、过孔盖油（建议选树脂塞孔 + 电镀填平，以配合 `U3` QFN-24 盘中热过孔）
-- **推荐叠层（华秋 4 层 1.6mm 7628 标准叠层）**：
+- **叠层结构（华秋 `04161H05-7628`，4 层 `1.6 mm` FR-4）**：
   - `L1 (F.Cu)`：`1 oz` 顶层信号与器件面
   - `L2 (In1.Cu)`：`0.5 oz` 完整 `GND` 参考地平面
   - `L3 (In2.Cu)`：`0.5 oz` `+3V3` 电源平面
@@ -79,7 +80,8 @@
 - **差分阻抗与等长**：
   - USB 差分（`90Ω`，`B.Cu`）：`W = 0.22 mm / S = 0.16 mm`（`MCU_USB` 差值 `~0.004 mm`，`USB_UART` 差值 `~0.07 mm`）
   - 以太网差分（`100Ω`，`F.Cu`）：`W = 0.19 mm / S = 0.20 mm`
-- **最小加工能力**：最小过孔钻径 `0.30 mm` / 最小线宽 `0.16 mm` / 最小净距 `0.127 mm`
+- **加工能力**：最小过孔钻径 `0.30 mm` / 最小线宽线距 `5.0 / 5.0 mil`（`0.127 mm`）
+- **推荐工艺**：如追求更高平整度与长期防氧化（`U3` QFN-24 盘中热过孔及 `SG1` 裸铜放电尖端），可选 **沉金（ENIG）+ 盘中孔（树脂塞孔电镀填平）**
 
 ---
 
@@ -87,37 +89,62 @@
 
 ```text
 .
-├── bl616cl-demo-board.kicad_pro       # KiCad 10 工程文件
-├── bl616cl-demo-board.kicad_sch       # 顶层原理图
-├── Power.kicad_sch                    # 电源子图（双 USB OR-ing + RT8059）
-├── BL616CL_Module.kicad_sch           # Ai-M64P-32S 模组、按键与 LED 子图
-├── Ethernet_RMII.kicad_sch            # LAN8720A + 网络变压器 + RJ45 子图
-├── USB_UART.kicad_sch                 # 双 Type-C + CH340C 自动下载子图
-├── TF_Card.kicad_sch                  # 4-bit SDH TF 卡座子图
-├── bl616cl-demo-board.kicad_pcb       # 4 层 PCB 文件
-├── bl616cl-demo-board_sch.kicad_wks   # 原理图图框模板
-├── bl616cl-demo-board_pcb.kicad_wks   # PCB 图框模板
-├── bl616cl-demo-board.kicad_sym       # 自定义符号库
-├── bl616cl-demo-board.pretty/         # 自定义封装库
-├── 3dmodels/                          # 自定义 3D 模型（STEP / WRL）
-├── fp-lib-table / sym-lib-table       # 项目级库表（${KIPRJMOD} 相对路径）
-├── docs/                              # 3D 渲染效果图
-└── fabrication/huaqiu/                # 华秋 7628 生产文件（Gerber / BOM / CPL / 下单说明）
+├── bl616cl-demo-board.kicad_pro                               # KiCad 10 工程文件
+├── bl616cl-demo-board.kicad_sch                               # 顶层原理图
+├── Power.kicad_sch                                            # 电源子图（双 USB OR-ing + RT8059）
+├── BL616CL_Module.kicad_sch                                   # Ai-M64P-32S 模组、按键与 LED 子图
+├── Ethernet_RMII.kicad_sch                                    # LAN8720A + 网络变压器 + RJ45 子图
+├── USB_UART.kicad_sch                                         # 双 Type-C + CH340C 自动下载子图
+├── TF_Card.kicad_sch                                          # 4-bit SDH TF 卡座子图
+├── bl616cl-demo-board.kicad_pcb                               # 4 层 PCB 文件
+├── bl616cl-demo-board_sch.kicad_wks                           # 原理图图框模板
+├── bl616cl-demo-board_pcb.kicad_wks                           # PCB 图框模板
+├── bl616cl-demo-board.kicad_sym                               # 自定义符号库
+├── bl616cl-demo-board.pretty/                                 # 自定义封装库
+├── 3dmodels/                                                  # 自定义 3D 模型（STEP / WRL）
+├── fp-lib-table / sym-lib-table                               # 项目级库表（${KIPRJMOD} 相对路径）
+├── docs/                                                      # 3D 渲染效果图
+└── fabrication/huaqiu/
+    ├── bl616cl-demo-board_Huaqiu_7628_Gerber.zip              # Gerber + PTH/NPTH 钻孔
+    ├── Huaqiu_SMT_BOM.{xlsx,csv}                              # 原始导出参考 BOM（35 种 / 76 颗）
+    ├── Huaqiu_SMT_BOM_Selected_BA12612150904.xlsx             # 华秋后台最终选型归档 BOM（实单）
+    ├── Huaqiu_SMT_CPL.{xlsx,csv}                              # SMT 贴片坐标文件
+    └── 华秋7628工艺与下单说明.txt                               # 下单工艺说明
 ```
 
 ---
 
-## 打样与贴片记录
+## 打样与贴片记录（`V1.0`）
 
-| 版本 | 日期 | 厂家 | 订单编号 | 备注 |
-| :---: | :---: | :---: | --- | --- |
-| `V1.0` | `2026-12-15` | 华秋电路（HQPCB） | PCB：`3922391`<br>SMT+BOM：`BA12612150904` | 4 层 1.6mm 7628 沉金绿油；`U1`（模组）与 `J3`（下沉式 RJ45）设为不贴，回板自焊；详细工艺参数见 [华秋7628工艺与下单说明.txt](fabrication/huaqiu/华秋7628工艺与下单说明.txt) |
+- **日期 / 厂家**：`2026-12-15` · 华秋电路（HQPCB）
+- **订单编号**：PCB `3922391` ｜ SMT+BOM `BA12612150904`
+- **贴片范围**：单板共 76 颗器件，实际 SMT 贴装 **74 颗**，**2 颗不贴**（`U1` `Ai-M64P-32S` 模组、`J3` 下沉式 RJ45，回板自焊）；5 片物料选型小计约 `￥144.96`（含备损/最小起订量），完整实单表见 [Huaqiu_SMT_BOM_Selected_BA12612150904.xlsx](fabrication/huaqiu/Huaqiu_SMT_BOM_Selected_BA12612150904.xlsx)。
 
-**V1.0 实际贴片已核验替代料号（相对原始 BOM）：**
-- `J4`（TF 卡座）：汉博 `TF-015`（替代惠灵 `TFW1X-9P`，焊盘与定位孔 100% 兼容）
-- `T1`（网络变压器）：华升微 `HSW-H1216S`（替代 `HST-0032SXCR`，引脚定义与封装 100% 兼容）
-- `L1`（2.2µH 电感）：奇力新 `MHCD201610A-2R2M-A8S`（`Isat=2.0A / Irms=1.3A / 170mΩ`）
-- `SW1`/`SW2`（轻触开关）：讯普 `TS-1088-AR02526`（2 脚 `3×4mm`，高度 `2.5mm`）
-- `X1`（25MHz 晶振）：扬兴 `YSX321SL` 系列 **无源** `3225-4P`（注：务必选用无源 `18pF/20pF` 款以匹配 `C9`/`C12 = 27pF`）
+### 实单 PCB 审核参数（订单 `3922391`）
 
-> 华秋后台最终选型导出的 BOM 表格待后续补充归档至 `fabrication/huaqiu/`。
+| 参数 | 下单参数 | 华秋审核参数 | 备注 |
+|---|---|---|---|
+| **板材 / 层数 / 板厚** | FR-4（TG135）/ 4 层 / `1.6 mm` | 同左 | 叠层 `04161H05-7628` |
+| **铜厚** | 外层 `1 oz` / 内层 `0.5 oz` | 同左 | 面铜、孔铜常规 |
+| **交货形式 / 数量** | 单片出货 / `5` 片 | **拼板出货** / `5` 大片（`1×1`） | 加工艺边便于 SMT 过轨，接受打叉板 |
+| **板子大小 / 工艺边** | `7.2 × 5.0 cm` / 无 | **`7.2 × 6.0 cm` / 上下 `5.00 mm`** | **V 割**分板 |
+| **最小线宽线距 / 过孔** | `6.0 / 6.0 mil` / `0.30 mm` | **`5.0 / 5.0 mil`** / `0.30 mm` | 孔环 `4.0 mil`，PTH 孔 `≤ 6.0 mm` |
+| **表面处理** | 有铅喷锡 | 同左 | — |
+| **阻焊 / 字符 / 过孔** | 绿油 / 白字 / 过孔盖油 | 同左 | **盘中孔：无** |
+| **阻抗管控** | 无要求 | 同左 | 按 7628 叠层走线宽度设计 |
+| **测试与标识** | 样品免费飞针测试 | 同左 | 华秋 UL + 周期（年/周）、加客编 |
+
+### 实单关键选型与替代料号（订单 `BA12612150904`）
+
+| 位号 | 华秋编码 | 实际选型型号（品牌） | 规格说明 |
+| :---: | :---: | --- | --- |
+| `X1` | `G11500473` | `XL2RI-111-25M`（YXC 扬兴） | **无源晶振** `25MHz ±10ppm 18pF 50Ω SMD3225-4P`（同原 `X322525MRB4SI`，匹配 `C9`/`C12=27pF`） |
+| `T1` | `G55632118` | `HSW-H1216S`（HSW 华升微） | 10/100M 单口 SOP-16 网络变压器（替代 `HST-0032SXCR`，脚位与封装 100% 兼容） |
+| `J4` | `G4652332` | `TF-015`（Hanbo 汉博） | 9-Pin 自弹式 TF 卡座（替代 `TFW1X-9P`，焊盘与定位孔 100% 兼容） |
+| `J1`/`J2` | `G4191933` | `TYPE-C-31-M-12`（HRO 韩荣） | Type-C 16P 卧贴母座（`5A / 20V`） |
+| `L1` | `G4202516` | `MHCD201610A-2R2M-A8S`（Chilisin 奇力新） | 2016 功率电感 `2.2µH ±20%`（`Isat=2.0A / Irms=1.3A / 170mΩ`） |
+| `FB1` | `G0089355` | `MPZ1608S601ATA00`（TDK） | 0603 磁珠 `600Ω@100MHz ±25% 150mΩ 1A` |
+| `SW1`/`SW2` | `G4689680` | `TS-1088-AR02526`（XUNPU 讯普） | 2 脚 `3×4mm` 轻触开关（高 `2.5 mm`，2.6N） |
+| `U2` | `G0069673` | `RT8059GJ5`（Richtek 立锜） | TSOT23-5 1A 同步降压 Buck |
+| `U3` | `G1802886` | `LAN8720A-CP-TR`（Microchip） | QFN-24（4×4）10/100M RMII PHY |
+| `U4` | `G3322488` | `CH340C`（WCH 沁恒） | SOP-16 USB 转串口（内置晶振） |
