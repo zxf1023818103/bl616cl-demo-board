@@ -24,7 +24,21 @@
 | **左侧（模组 / 按键）** | **后侧（天线镂空槽）** |
 | ![Left View](docs/render_left.png) | ![Back View](docs/render_back.png) |
 
-> *注：以下 8 张效果图由 **Blender 5.3 Cycles（AgX 色彩管理）** 物理路径追踪渲染；全板 76 颗器件均已按实单规格书与高清实拍图校色并写入 `3dmodels/`（23 个 `.wrl` + 6 个同步 `COLOUR_RGB` 的自定义 `.step`）：载板绿油 + 有铅喷锡（`HAL SnPb`，无沉金）；`U1` 洋白铜屏蔽盖 + 黑色模组 PCB + 镀金 IPEX/邮票孔；`J1`/`J2` Type-C 为 201 不锈钢镀镍 50µ" 外壳 + C2680（H65）镍底镀金 0.5µ" 端子；`J3` 富港 `FG-RJ-050-2` 为黄铜镀镍锡外壳 + 磷铜镀金触点 + 左黄/右绿未点亮半透 LED；`J4` 汉博 `TF-015` 为不锈钢外壳 + 黑色 LCP；`SW1`/`SW2` 讯普 `TS-1088-AR` 为 SUS 镀镍盖板 + 黑色 LCP 按钮/基座 + 黄铜镀银端子；`D3`/`D4` 为水清透明胶体 LED；`X1`/`L1`/`FB1`/MLCC/电阻/IC 均按介质与表面镀层独立建模。*
+> *注：以上 8 张效果图由 **Blender 5.3 Cycles（AgX 色彩管理）** 物理路径追踪渲染；全板 76 颗器件均已按实单规格书与高清实拍图校色并写入 `3dmodels/`（23 个 `.wrl` + 6 个同步 `COLOUR_RGB` 的自定义 `.step`）：载板绿油 + 有铅喷锡（`HAL SnPb`，无沉金）；`U1` 洋白铜屏蔽盖 + 黑色模组 PCB + 镀金 IPEX/邮票孔；`J1`/`J2` Type-C 为 201 不锈钢镀镍 50µ" 外壳 + C2680（H65）镍底镀金 0.5µ" 端子；`J3` 富港 `FG-RJ-050-2` 为黄铜镀镍锡外壳 + 磷铜镀金触点 + 左黄/右绿未点亮半透 LED；`J4` 汉博 `TF-015` 为不锈钢外壳 + 黑色 LCP；`SW1`/`SW2` 讯普 `TS-1088-AR` 为 SUS 镀镍盖板 + 黑色 LCP 按钮/基座 + 黄铜镀银端子；`D3`/`D4` 为水清透明胶体 LED；`X1`/`L1`/`FB1`/MLCC/电阻/IC 均按介质与表面镀层独立建模。*
+
+### 通电 LED 全亮效果（暗棚）
+
+<p align="center">
+  <img src="docs/render_lit_iso_right.png" alt="BL616CL Demo Board All LEDs Lit" width="100%">
+</p>
+
+| 前左斜视（`D4` 宝蓝 / `D3` 翠绿） | 正面俯视（Top） |
+| :---: | :---: |
+| ![Lit Hero](docs/render_lit_hero.png) | ![Lit Top](docs/render_lit_top.png) |
+
+<p align="center">
+  <img src="docs/render_lit_right.png" alt="RJ45 Status LEDs Lit (Left Yellow / Right Green)" width="90%">
+</p>
 
 ---
 
