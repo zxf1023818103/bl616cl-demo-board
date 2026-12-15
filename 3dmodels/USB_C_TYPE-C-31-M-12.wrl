@@ -23,12 +23,12 @@ DEF TXFM_3 Transform {
 DEF SHAPE_1 Shape {
  appearance DEF APP_1 Appearance {
   material Material {
-      ambientIntensity 0.14
-      diffuseColor 0.075 0.078 0.085
-      specularColor 0.22 0.22 0.24
-      emissiveColor 0 0 0
-      shininess 0.36
-      transparency 0
+      ambientIntensity 0.080
+      diffuseColor 0.0950 0.0980 0.1040
+      specularColor 0.2400 0.2450 0.2600
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.340
+      transparency 0.000
     } }
  geometry DEF FACE_1 IndexedFaceSet {
   coord DEF COORD_1 Coordinate { point [
@@ -307,12 +307,12 @@ DEF SHAPE_4 Shape {
 DEF SHAPE_5 Shape {
  appearance DEF APP_2 Appearance {
   material Material {
-      ambientIntensity 0.17
-      diffuseColor 0.28 0.29 0.32
-      specularColor 0.94 0.95 0.98
-      emissiveColor 0 0 0
-      shininess 0.88
-      transparency 0
+      ambientIntensity 0.160
+      diffuseColor 0.7200 0.7180 0.7060
+      specularColor 0.9000 0.8950 0.8780
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.800
+      transparency 0.000
     } }
  geometry DEF FACE_5 IndexedFaceSet {
   coord DEF COORD_5 Coordinate { point [
@@ -13302,12 +13302,12 @@ DEF SHAPE_377 Shape {
 DEF SHAPE_378 Shape {
  appearance DEF APP_3 Appearance {
   material Material {
-      ambientIntensity 0.20
-      diffuseColor 0.46 0.34 0.10
-      specularColor 0.98 0.86 0.42
-      emissiveColor 0 0 0
-      shininess 0.88
-      transparency 0
+      ambientIntensity 0.220
+      diffuseColor 0.8400 0.7400 0.4400
+      specularColor 0.9800 0.9200 0.6800
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.760
+      transparency 0.000
     } }
  geometry DEF FACE_378 IndexedFaceSet {
   coord DEF COORD_378 Coordinate { point [

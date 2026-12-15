@@ -23,12 +23,12 @@ DEF TXFM_3 Transform {
 DEF SHAPE_1 Shape {
  appearance DEF APP_1 Appearance {
   material Material {
-      ambientIntensity 0.20
-      diffuseColor 0.46 0.34 0.10
-      specularColor 0.98 0.86 0.42
-      emissiveColor 0 0 0
-      shininess 0.88
-      transparency 0
+      ambientIntensity 0.200
+      diffuseColor 0.8200 0.6500 0.2400
+      specularColor 0.9600 0.8600 0.4400
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.740
+      transparency 0.000
     } }
  geometry DEF FACE_1 IndexedFaceSet {
   coord DEF COORD_1 Coordinate { point [
@@ -77,12 +77,12 @@ DEF SHAPE_3 Shape {
 DEF SHAPE_4 Shape {
  appearance DEF APP_2 Appearance {
   material Material {
-      ambientIntensity 0.14
-      diffuseColor 0.075 0.078 0.085
-      specularColor 0.22 0.22 0.24
-      emissiveColor 0 0 0
-      shininess 0.36
-      transparency 0
+      ambientIntensity 0.080
+      diffuseColor 0.0950 0.0980 0.1040
+      specularColor 0.2400 0.2450 0.2600
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.340
+      transparency 0.000
     } }
  geometry DEF FACE_4 IndexedFaceSet {
   coord DEF COORD_4 Coordinate { point [
@@ -1746,12 +1746,12 @@ DEF SHAPE_86 Shape {
 DEF SHAPE_87 Shape {
  appearance DEF APP_3 Appearance {
   material Material {
-      ambientIntensity 0.17
-      diffuseColor 0.28 0.29 0.32
-      specularColor 0.94 0.95 0.98
-      emissiveColor 0 0 0
-      shininess 0.88
-      transparency 0
+      ambientIntensity 0.140
+      diffuseColor 0.6800 0.6920 0.7060
+      specularColor 0.8000 0.8120 0.8280
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.760
+      transparency 0.000
     } }
  geometry DEF FACE_87 IndexedFaceSet {
   coord DEF COORD_87 Coordinate { point [
@@ -1810,12 +1810,12 @@ DEF SHAPE_90 Shape {
 DEF SHAPE_91 Shape {
  appearance DEF APP_4 Appearance {
   material Material {
-      ambientIntensity 0.14
-      diffuseColor 0.075 0.078 0.085
-      specularColor 0.22 0.22 0.24
-      emissiveColor 0 0 0
-      shininess 0.36
-      transparency 0
+      ambientIntensity 0.080
+      diffuseColor 0.0950 0.0980 0.1040
+      specularColor 0.2400 0.2450 0.2600
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.340
+      transparency 0.000
     } }
  geometry DEF FACE_91 IndexedFaceSet {
   coord DEF COORD_91 Coordinate { point [
@@ -2954,12 +2954,12 @@ DEF SHAPE_170 Shape {
 DEF SHAPE_171 Shape {
  appearance DEF APP_5 Appearance {
   material Material {
-      ambientIntensity 0.24
-      diffuseColor 0.90 0.74 0.10
-      specularColor 0.98 0.92 0.55
-      emissiveColor 0.10 0.08 0.01
-      shininess 0.92
-      transparency 0.25
+      ambientIntensity 0.200
+      diffuseColor 0.2000 0.6400 0.2800
+      specularColor 0.7600 0.9200 0.8000
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.860
+      transparency 0.420
     } }
  geometry DEF FACE_171 IndexedFaceSet {
   coord DEF COORD_171 Coordinate { point [
@@ -3200,12 +3200,12 @@ DEF SHAPE_187 Shape {
 DEF SHAPE_188 Shape {
  appearance DEF APP_6 Appearance {
   material Material {
-      ambientIntensity 0.24
-      diffuseColor 0.12 0.75 0.26
-      specularColor 0.72 0.96 0.76
-      emissiveColor 0.02 0.10 0.03
-      shininess 0.92
-      transparency 0.25
+      ambientIntensity 0.200
+      diffuseColor 0.7800 0.6600 0.1800
+      specularColor 0.9000 0.8800 0.6800
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.860
+      transparency 0.420
     } }
  geometry DEF FACE_188 IndexedFaceSet {
   coord DEF COORD_188 Coordinate { point [
@@ -8381,12 +8381,12 @@ DEF SHAPE_399 Shape {
 DEF SHAPE_400 Shape {
  appearance DEF APP_7 Appearance {
   material Material {
-      ambientIntensity 0.17
-      diffuseColor 0.28 0.29 0.32
-      specularColor 0.94 0.95 0.98
-      emissiveColor 0 0 0
-      shininess 0.88
-      transparency 0
+      ambientIntensity 0.190
+      diffuseColor 0.7800 0.7850 0.7780
+      specularColor 0.6000 0.6050 0.6000
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.450
+      transparency 0.000
     } }
  geometry DEF FACE_400 IndexedFaceSet {
   coord DEF COORD_400 Coordinate { point [

@@ -23,12 +23,12 @@ DEF TXFM_3 Transform {
 DEF SHAPE_1 Shape {
  appearance DEF APP_1 Appearance {
   material Material {
-      ambientIntensity 0.14
-      diffuseColor 0.075 0.078 0.085
-      specularColor 0.22 0.22 0.24
-      emissiveColor 0 0 0
-      shininess 0.36
-      transparency 0
+      ambientIntensity 0.100
+      diffuseColor 0.1200 0.1220 0.1280
+      specularColor 0.2200 0.2250 0.2350
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.280
+      transparency 0.000
     } }
  geometry DEF FACE_1 IndexedFaceSet {
   coord DEF COORD_1 Coordinate { point [
@@ -477,12 +477,12 @@ DEF SHAPE_7 Shape {
 DEF SHAPE_8 Shape {
  appearance DEF APP_2 Appearance {
   material Material {
-      ambientIntensity 0.18
-      diffuseColor 0.86 0.86 0.84
-      specularColor 0.22 0.22 0.22
-      emissiveColor 0 0 0
-      shininess 0.28
-      transparency 0
+      ambientIntensity 0.180
+      diffuseColor 0.7400 0.7380 0.7280
+      specularColor 0.8400 0.8380 0.8250
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.700
+      transparency 0.000
     } }
  geometry DEF FACE_8 IndexedFaceSet {
   coord DEF COORD_8 Coordinate { point [
@@ -2350,7 +2350,16 @@ DEF SHAPE_110 Shape {
 }
 }
 DEF SHAPE_111 Shape {
- appearance USE APP_2
+ appearance DEF APP_3 Appearance {
+  material Material {
+      ambientIntensity 0.200
+      diffuseColor 0.8600 0.8600 0.8500
+      specularColor 0.9200 0.9200 0.9000
+      emissiveColor 0.0000 0.0000 0.0000
+      shininess 0.780
+      transparency 0.000
+    }
+ }
  geometry DEF FACE_111 IndexedFaceSet {
   coord DEF COORD_111 Coordinate { point [
   0.80001068 -0.24606299 -0.55511811,0.80001068 0.24606299 -0.55511811,
@@ -2364,7 +2373,7 @@ DEF SHAPE_111 Shape {
 }
 }
 DEF SHAPE_112 Shape {
- appearance USE APP_2
+ appearance USE APP_3
  geometry DEF FACE_112 IndexedFaceSet {
   coord DEF COORD_112 Coordinate { point [
   0.6157694 0.24606299 -0.59055118,0.6157694 -0.24606299 -0.59055118,
@@ -2378,7 +2387,7 @@ DEF SHAPE_112 Shape {
 }
 }
 DEF SHAPE_113 Shape {
- appearance USE APP_2
+ appearance USE APP_3
  geometry DEF FACE_113 IndexedFaceSet {
   coord DEF COORD_113 Coordinate { point [
   0.80001068 -0.24606299 -0.59055118,0.80001068 -0.24606299 -0.55511811,
@@ -2394,7 +2403,7 @@ DEF SHAPE_113 Shape {
 }
 }
 DEF SHAPE_114 Shape {
- appearance USE APP_2
+ appearance USE APP_3
  geometry DEF FACE_114 IndexedFaceSet {
   coord DEF COORD_114 Coordinate { point [
   0.80001068 0.24606299 -0.55511811,0.80001068 0.24606299 -0.59055118,
@@ -2410,7 +2419,7 @@ DEF SHAPE_114 Shape {
 }
 }
 DEF SHAPE_115 Shape {
- appearance USE APP_2
+ appearance USE APP_3
  geometry DEF FACE_115 IndexedFaceSet {
   coord DEF COORD_115 Coordinate { point [
   0.98425197 0.24606299 -0.59448819,0.98425197 -0.24606299 -0.59448819,
@@ -2424,7 +2433,7 @@ DEF SHAPE_115 Shape {
 }
 }
 DEF SHAPE_116 Shape {
- appearance USE APP_2
+ appearance USE APP_3
  geometry DEF FACE_116 IndexedFaceSet {
   coord DEF COORD_116 Coordinate { point [
   0.98425197 -0.24606299 -0.59448819,0.6157694 -0.24606299 -0.59448819,
@@ -2438,7 +2447,7 @@ DEF SHAPE_116 Shape {
 }
 }
 DEF SHAPE_117 Shape {
- appearance USE APP_2
+ appearance USE APP_3
  geometry DEF FACE_117 IndexedFaceSet {
   coord DEF COORD_117 Coordinate { point [
   -0.98425197 -0.23731536 -0.55511811,-0.98425197 0.23731536 -0.55511811,
@@ -2452,7 +2461,7 @@ DEF SHAPE_117 Shape {
 }
 }
 DEF SHAPE_118 Shape {
- appearance USE APP_2
+ appearance USE APP_3
  geometry DEF FACE_118 IndexedFaceSet {
   coord DEF COORD_118 Coordinate { point [
   -0.80001068 -0.23731536 -0.55511811,-0.80001068 -0.23731536 -0.59055118,
@@ -2468,7 +2477,7 @@ DEF SHAPE_118 Shape {
 }
 }
 DEF SHAPE_119 Shape {
- appearance USE APP_2
+ appearance USE APP_3
  geometry DEF FACE_119 IndexedFaceSet {
   coord DEF COORD_119 Coordinate { point [
   -0.6157694 -0.23731536 -0.59055118,-0.6157694 0.23731536 -0.59055118,
@@ -2482,7 +2491,7 @@ DEF SHAPE_119 Shape {
 }
 }
 DEF SHAPE_120 Shape {
- appearance USE APP_2
+ appearance USE APP_3
  geometry DEF FACE_120 IndexedFaceSet {
   coord DEF COORD_120 Coordinate { point [
   -0.80001068 0.23731536 -0.59055118,-0.80001068 0.23731536 -0.55511811,
@@ -2498,7 +2507,7 @@ DEF SHAPE_120 Shape {
 }
 }
 DEF SHAPE_121 Shape {
- appearance USE APP_2
+ appearance USE APP_3
  geometry DEF FACE_121 IndexedFaceSet {
   coord DEF COORD_121 Coordinate { point [
   -0.98425197 -0.23731536 -0.59448819,-0.98425197 0.23731536 -0.59448819,
@@ -2512,7 +2521,7 @@ DEF SHAPE_121 Shape {
 }
 }
 DEF SHAPE_122 Shape {
- appearance USE APP_2
+ appearance USE APP_3
  geometry DEF FACE_122 IndexedFaceSet {
   coord DEF COORD_122 Coordinate { point [
   -0.98425197 -0.23731536 -0.59448819,-0.98425197 0.23731536 -0.59448819,
