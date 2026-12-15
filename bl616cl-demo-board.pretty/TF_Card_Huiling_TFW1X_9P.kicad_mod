@@ -1,0 +1,164 @@
+(footprint "TF_Card_Huiling_TFW1X_9P"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (attr smd)
+  (descr "Huiling TFW1X-XXXX-X000-E (22010112) 9-Pin Push-Push MicroSD / TF Card Socket with Card Detect switch (card insertion edge at +Y)")
+  (tags "TF MicroSD card socket 22010112 TFW1X 9-pin push-push")
+
+  (property "Reference" "REF**" (at 0 -7.6 0)
+    (layer "F.SilkS")
+    (uuid "184e876f-0795-42b4-ac14-429dc847cb25")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "TF_Card_Huiling_TFW1X_9P" (at 0 9.2 0)
+    (layer "F.Fab")
+    (uuid "02f495d1-2301-4172-9bc1-e1205f0a7601")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "d0ceff32-a695-4325-bf4a-0b81db3a31ec")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -8.5 -6.9)
+    (end 8.8 8.6)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "e1ca8b87-16cd-40f3-a596-53e3f839a65a")
+  )
+
+  (fp_rect
+    (start -5.8 -3.8)
+    (end 5.8 7.6)
+    (stroke (width 0.12) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "334abcfe-4199-4e71-9904-873f34093c54")
+  )
+
+  (fp_rect
+    (start -8.1 -6.4)
+    (end 8.4 8.2)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "0caac180-2f55-49bb-b2c6-2e720ff941e7")
+  )
+
+  (pad "9" smd rect
+    (at -6.4 -5.75)
+    (size 0.6 1.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "a1fe948c-bed8-4025-8b67-64c9b5ee0445")
+  )
+
+  (pad "8" smd rect
+    (at -5.3 -5.75)
+    (size 0.6 1.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "3807be86-dc36-4fa3-982c-794024a2925b")
+  )
+
+  (pad "7" smd rect
+    (at -4.2 -5.75)
+    (size 0.6 1.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "81ba15c9-d678-4695-950a-37a8a29e567a")
+  )
+
+  (pad "6" smd rect
+    (at -3.1 -5.75)
+    (size 0.6 1.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "a0426081-0757-46f2-bbc1-78826cf8b645")
+  )
+
+  (pad "5" smd rect
+    (at -2 -5.75)
+    (size 0.6 1.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "6b3e75eb-fc14-4e29-8117-6c30dc27a68c")
+  )
+
+  (pad "4" smd rect
+    (at -0.9 -5.75)
+    (size 0.6 1.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "924549e3-d6f8-4aca-971a-fa94c4632a1d")
+  )
+
+  (pad "3" smd rect
+    (at 0.2 -5.75)
+    (size 0.6 1.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "3e664de9-3317-4065-bf3f-a2d9291a9df2")
+  )
+
+  (pad "2" smd rect
+    (at 1.3 -5.75)
+    (size 0.6 1.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "418ea9e2-7bf2-4270-9dcf-ff295d49c33c")
+  )
+
+  (pad "1" smd rect
+    (at 2.4 -5.75)
+    (size 0.6 1.6)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "9afec22f-e9c2-4c80-8fb1-eb36b3e2d7f3")
+  )
+
+  (pad "SH" smd rect
+    (at -7.6 -4.75)
+    (size 1.2 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "1165475b-4ab9-427e-97aa-cb0586b55458")
+  )
+
+  (pad "SH" smd rect
+    (at -7.6 4.85)
+    (size 1.2 2.2)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "95506324-df9e-40c8-aae5-f133ee5def00")
+  )
+
+  (pad "SH" smd rect
+    (at 7 -4.75)
+    (size 1.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "89a907be-8784-4a2e-839e-01cf07766e15")
+  )
+
+  (pad "SH" smd rect
+    (at 7.9 4.85)
+    (size 1.2 2.2)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "ee1a2e46-3c08-482a-9def-ab5b959783cd")
+  )
+
+  (pad "" np_thru_hole circle
+    (at -4.8 5.25)
+    (size 1 1)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "e7c1917f-45a2-4638-ad1e-6d0fb9ea302b")
+  )
+
+  (pad "" np_thru_hole circle
+    (at 3.2 5.25)
+    (size 1 1)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "394e6158-49b7-4e41-8246-274106d94d36")
+  )
+	(model "${KIPRJMOD}/3dmodels/TF_Card_Huiling_TFW11.wrl"
+		(offset (xyz 0.15 -2 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
+)

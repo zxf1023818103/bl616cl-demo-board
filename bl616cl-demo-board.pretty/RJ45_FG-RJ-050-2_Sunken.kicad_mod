@@ -1,0 +1,178 @@
+(footprint "RJ45_FG-RJ-050-2_Sunken"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (attr through_hole)
+  (descr "FG-RJ-050-2 (22010204 / LCSC C53457404) sunken right-angle shielded RJ45 8P8C with Green/Yellow LEDs, 17.0x7.4mm board cutout")
+  (tags "RJ45 FG-RJ-050-2 sunken ethernet LED shielded")
+
+  (property "Reference" "REF**" (at 0 -2.5 0)
+    (layer "F.SilkS")
+    (uuid "9b9255e7-4a1d-459a-996a-c908bfc78b81")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "RJ45_FG-RJ-050-2_Sunken" (at 0 16.8 0)
+    (layer "F.Fab")
+    (uuid "732dcc85-c63b-4190-bb91-9859b3befbbf")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "09d1414d-5380-4fe3-92d6-6d0fe2472728")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -11.2 -1.5)
+    (end 11.2 16)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "0c879262-88b7-44c0-81ad-b53530ec6bd8")
+  )
+
+  (fp_rect
+    (start -8.5 -1.2)
+    (end 8.5 3.1)
+    (stroke (width 0.12) (type default))
+    (fill none)
+    (layer "Dwgs.User")
+    (uuid "d8e4986c-265d-4366-8ae9-a8eb60f85118")
+  )
+
+  (fp_rect
+    (start -8.1 -1)
+    (end 8.1 15.3)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "e1e21393-50d7-42d7-b6f4-08a962d64d91")
+  )
+
+  (pad "1" thru_hole circle
+    (at 3.57 0)
+    (size 1.32 1.32)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (uuid "f7c3e891-4d42-49f0-94ed-935ab867926d")
+  )
+
+  (pad "2" thru_hole circle
+    (at 2.55 1.1)
+    (size 1.32 1.32)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (uuid "8aca21da-29a1-4c91-ae4f-e90b72882f7d")
+  )
+
+  (pad "3" thru_hole circle
+    (at 1.53 0)
+    (size 1.32 1.32)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (uuid "45081e29-f756-4327-a2c9-77a970c249fe")
+  )
+
+  (pad "4" thru_hole circle
+    (at 0.51 1.1)
+    (size 1.32 1.32)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (uuid "dd93c729-03da-4514-9d3a-f58942f6db10")
+  )
+
+  (pad "5" thru_hole circle
+    (at -0.51 0)
+    (size 1.32 1.32)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (uuid "e99187dd-bc24-4e24-b39d-170bd8e55697")
+  )
+
+  (pad "6" thru_hole circle
+    (at -1.53 1.1)
+    (size 1.32 1.32)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (uuid "71216086-6957-47c3-93f0-a8b249f38558")
+  )
+
+  (pad "7" thru_hole circle
+    (at -2.55 0)
+    (size 1.32 1.32)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (uuid "ab2069a5-096d-4cec-b45f-fd44852f90a9")
+  )
+
+  (pad "8" thru_hole circle
+    (at -3.57 1.1)
+    (size 1.30 1.30)
+    (drill 0.95)
+    (layers "*.Cu" "*.Mask")
+    (uuid "bfa4774c-0e9b-4220-abba-c4e3e7e8b6d4")
+  )
+
+  (pad "9" thru_hole circle
+    (at 6.86 2.18)
+    (size 1.32 1.32)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (uuid "3284bdb2-d9f3-4c09-bd5f-81e23ba2f940")
+  )
+
+  (pad "10" thru_hole circle
+    (at 4.57 2.18)
+    (size 1.32 1.32)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (uuid "01c1105d-ccdc-4d59-977d-5a1cc13f4a53")
+  )
+
+  (pad "11" thru_hole circle
+    (at -4.57 2.18)
+    (size 1.30 1.30)
+    (drill 0.95)
+    (layers "*.Cu" "*.Mask")
+    (uuid "f0410003-aa89-421f-9fe2-282d29785dc1")
+  )
+
+  (pad "12" thru_hole circle
+    (at -6.86 2.18)
+    (size 1.32 1.32)
+    (drill 1.0)
+    (layers "*.Cu" "*.Mask")
+    (uuid "dea22558-416b-4ed3-939b-2229e65893b7")
+  )
+
+  (pad "SH" thru_hole oval
+    (at -9.92 7.5)
+    (size 2.2 3.5)
+    (drill oval 1.2 2.5)
+    (layers "*.Cu" "*.Mask")
+    (uuid "817eb83d-643f-4dbc-991b-93d180fda233")
+  )
+
+  (pad "SH" thru_hole oval
+    (at 9.92 7.5)
+    (size 2.2 3.5)
+    (drill oval 1.2 2.5)
+    (layers "*.Cu" "*.Mask")
+    (uuid "f3d45766-5dae-4298-a5a1-3af06e34af9b")
+  )
+
+  (fp_line (start -8.5 3.1) (end 8.5 3.1) (stroke (width 0.15) (type dash)) (layer "Dwgs.User"))
+  (fp_line (start -8.5 3.1) (end -8.5 10.5) (stroke (width 0.15) (type dash)) (layer "Dwgs.User"))
+  (fp_line (start 8.5 3.1) (end 8.5 10.5) (stroke (width 0.15) (type dash)) (layer "Dwgs.User"))
+  (fp_line (start -8.5 10.5) (end 8.5 10.5) (stroke (width 0.15) (type dash)) (layer "Dwgs.User"))
+  (fp_line (start -8.5 -1.4) (end 8.5 -1.4) (stroke (width 0.15) (type solid)) (layer "F.SilkS"))
+  (fp_line (start -8.5 -1.4) (end -8.5 2.8) (stroke (width 0.15) (type solid)) (layer "F.SilkS"))
+  (fp_line (start 8.5 -1.4) (end 8.5 2.8) (stroke (width 0.15) (type solid)) (layer "F.SilkS"))
+  (fp_circle (center 3.57 -1.0) (end 3.77 -1.0) (stroke (width 0.2) (type solid)) (fill yes) (layer "F.SilkS"))
+	(model "${KIPRJMOD}/3dmodels/RJ45_Sunken_MJ88.wrl"
+		(offset (xyz 0 -7.85 -3.95))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
+)

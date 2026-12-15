@@ -1,0 +1,85 @@
+(footprint "SW_Tactile_3x4x2mm_4Pin"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (attr smd)
+  (descr "3x4x2mm 4-Pin SMD Tactile Push Button Switch (17010004) - diagonal pins 1 & 2 wired for 100% orientation immunity")
+  (tags "switch tactile 3x4x2 SMD 17010004")
+
+  (property "Reference" "REF**" (at 0 -2.5 0)
+    (layer "F.SilkS")
+    (uuid "3c982c32-0e61-432a-8db8-e4842b324ec2")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "SW_Tactile_3x4x2mm_4Pin" (at 0 2.5 0)
+    (layer "F.Fab")
+    (uuid "eb2f8ccb-6ace-4c0d-b60c-9a12e155f52e")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "bd91506d-cf9f-40c1-9755-f2037040ef1e")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -2.95 -1.85)
+    (end 2.95 1.85)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "e22ca810-485e-4111-8117-156f928ba96f")
+  )
+
+  (fp_rect
+    (start -1.4 -1.55)
+    (end 1.4 1.55)
+    (stroke (width 0.12) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "200faf4e-2d36-4122-b49e-69a50960fb39")
+  )
+
+  (fp_rect
+    (start -2 -1.5)
+    (end 2 1.5)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "ca1bd6b3-89bd-4f99-b810-09013c46dbdd")
+  )
+
+  (pad "1" smd roundrect
+    (at -2.1 -0.8)
+    (size 1.2 0.9)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "78e0b3b1-eabc-4497-8be1-0104581c5959")
+  )
+
+  (pad "2" smd roundrect
+    (at 2.1 0.8)
+    (size 1.2 0.9)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "5eaa7231-e03f-4924-a650-955d6bb8d32c")
+  )
+
+  (pad "" smd roundrect
+    (at -2.1 0.8)
+    (size 1.2 0.9)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "ab604af8-6e25-4ee1-9268-eaae51ba13d5")
+  )
+
+  (pad "" smd roundrect
+    (at 2.1 -0.8)
+    (size 1.2 0.9)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "97a22ba6-e8ea-486e-b3a5-b86e2ad0bce5")
+  )
+
+)

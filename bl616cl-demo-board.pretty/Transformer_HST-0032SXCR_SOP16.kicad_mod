@@ -1,0 +1,187 @@
+(footprint "Transformer_HST-0032SXCR_SOP16"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (attr smd)
+  (descr "CND-tek HST-0032SXCR (19030047 / C56647203) 10/100M PoE+ Single Port Ethernet Transformer SOP-16 (12.8x6.9mm, 10.67mm pad span)")
+  (tags "HST-0032SXCR ethernet transformer SOP16 PoE")
+
+  (property "Reference" "REF**" (at 0 -7.5 0)
+    (layer "F.SilkS")
+    (uuid "94664247-6164-4881-9b2f-e94d7ea2faf1")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "Transformer_HST-0032SXCR_SOP16" (at 0 7.5 0)
+    (layer "F.Fab")
+    (uuid "155a3215-89fc-4bc7-a14e-6913e3173b79")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "e37a4217-e127-4575-903e-5c83ea6e6ff0")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -5.6 -6.7)
+    (end 5.6 6.7)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "aae798fb-e254-424e-9134-487c09845eb1")
+  )
+
+  (fp_rect
+    (start -3.1 -6.4)
+    (end 3.1 6.4)
+    (stroke (width 0.12) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "2f04b440-c472-4243-ae18-5bb80753eb6c")
+  )
+
+  (fp_rect
+    (start -3.45 -6.4)
+    (end 3.45 6.4)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "eb0e61ee-7f1e-4555-b96b-17721a66f3d1")
+  )
+
+  (pad "1" smd roundrect
+    (at -4.3925 -4.445)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "c38982a5-6f10-4efe-9255-08e65c8babf8")
+  )
+
+  (pad "2" smd roundrect
+    (at -4.3925 -3.175)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "92d2d647-b01c-4876-ae0b-5caea181bde1")
+  )
+
+  (pad "3" smd roundrect
+    (at -4.3925 -1.905)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "01a047c7-cf28-4e3b-b8f7-e29ab0883ac2")
+  )
+
+  (pad "4" smd roundrect
+    (at -4.3925 -0.635)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "b4384c78-9ebe-4e21-b216-b3df426024ed")
+  )
+
+  (pad "5" smd roundrect
+    (at -4.3925 0.635)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "f86f6d70-2fc0-445c-bac7-7eaefd750635")
+  )
+
+  (pad "6" smd roundrect
+    (at -4.3925 1.905)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "1b399e7c-a09c-4498-8e8e-0af0d133cb51")
+  )
+
+  (pad "7" smd roundrect
+    (at -4.3925 3.175)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "eb8a3cb7-aba8-4fb1-a4d8-47eb17b0bfda")
+  )
+
+  (pad "8" smd roundrect
+    (at -4.3925 4.445)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "df739f43-3a3b-4885-bfa5-33f775d726ff")
+  )
+
+  (pad "9" smd roundrect
+    (at 4.3925 4.445)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "f15d48d6-298c-4481-a886-ec8d288d3a25")
+  )
+
+  (pad "10" smd roundrect
+    (at 4.3925 3.175)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "73bc4947-e728-4952-8ecf-de902964d9cb")
+  )
+
+  (pad "11" smd roundrect
+    (at 4.3925 1.905)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "84821b82-65f4-443b-9cfa-163db7dbd330")
+  )
+
+  (pad "12" smd roundrect
+    (at 4.3925 0.635)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "9c473adf-e9ae-45f9-aa17-d6f71327e311")
+  )
+
+  (pad "13" smd roundrect
+    (at 4.3925 -0.635)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "739cbbdf-e766-41f0-b12d-efdd360a8ede")
+  )
+
+  (pad "14" smd roundrect
+    (at 4.3925 -1.905)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "773d95e6-3f85-49ab-861f-524f314f3ef6")
+  )
+
+  (pad "15" smd roundrect
+    (at 4.3925 -3.175)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "2549dcc0-f07e-49ec-8c8b-5a655f768ae9")
+  )
+
+  (pad "16" smd roundrect
+    (at 4.3925 -4.445)
+    (size 1.885 0.64)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "6f97172c-69ac-4ca7-a6a7-1190e2732a71")
+  )
+
+  (fp_circle (center -2.6 -5.4) (end -2.3 -5.4) (stroke (width 0.2) (type solid)) (fill yes) (layer "F.SilkS"))
+	(model "${KIPRJMOD}/3dmodels/Transformer_HR601680_SOP16.wrl"
+		(offset (xyz 0 0 0.25))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 90))
+	)
+)

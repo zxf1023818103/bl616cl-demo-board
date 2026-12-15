@@ -1,0 +1,37 @@
+# KiCad local state, lock files, caches, and backups
+*.kicad_prl
+*.lck
+~*.lck
+*.bak
+*.000
+*.bck
+*.dcm.bak
+sym-lib-table.bak
+fp-lib-table.bak
+fp-info-cache
+*-backups/
+*-save.*
+_autosave-*
+*.tmp
+
+# KiCad generated intermediate/report files
+*.dsn
+*.ses
+*.net
+*.xml
+*.erc.rpt
+*.drc.rpt
+*-erc.txt
+*-drc.txt
+
+# Local working / scratch / backup directories
+.history/
+.mcp-backups/
+scratch/
+KiCad/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

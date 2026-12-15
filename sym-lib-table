@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "bl616cl-demo-board")(type "KiCad")(uri "${KIPRJMOD}/bl616cl-demo-board.kicad_sym")(options "")(descr "Custom symbols for BL616CL Demo Board"))
+)
